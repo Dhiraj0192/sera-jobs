@@ -1,0 +1,16 @@
+/*
+ * Works and Workers - Modern Frontend Redesign
+ * Main Stylesheet
+ */
+
+// Import variables and mixins
+@import 'variables';
+@import 'mixins';
+
+// Import base styles
+@import 'reset';
+@import 'typography';
+@import 'utilities';
+
+// Import header component
+@import 'header';

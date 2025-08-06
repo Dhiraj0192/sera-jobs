@@ -1,0 +1,143 @@
+/*
+ * Works and Workers - Modern Frontend Redesign
+ * Reset & Base Styles
+ */
+
+// Modern CSS Reset
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: $font-family-secondary;
+  font-size: $font-size-base;
+  font-weight: $font-weight-normal;
+  line-height: $line-height-base;
+  color: $text-primary;
+  background-color: $bg-light;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+// Remove default margin
+h1, h2, h3, h4, h5, h6,
+p, ul, ol, dl, figure,
+blockquote, fieldset, legend {
+  margin: 0 0 $spacer 0;
+}
+
+// Headings
+h1, h2, h3, h4, h5, h6 {
+  @include font-primary;
+  font-weight: $font-weight-semibold;
+  line-height: $line-height-sm;
+  color: $text-primary;
+}
+
+h1 {
+  font-size: $h1-font-size;
+  margin-bottom: $spacer-xl;
+}
+
+h2 {
+  font-size: $h2-font-size;
+  margin-bottom: $spacer-lg;
+}
+
+h3 {
+  font-size: $h3-font-size;
+  margin-bottom: $spacer;
+}
+
+h4 {
+  font-size: $h4-font-size;
+  margin-bottom: $spacer;
+}
+
+h5 {
+  font-size: $h5-font-size;
+  margin-bottom: $spacer-sm;
+}
+
+h6 {
+  font-size: $h6-font-size;
+  margin-bottom: $spacer-sm;
+}
+
+// Links
+a {
+  color: $primary;
+  text-decoration: none;
+  transition: $transition-base;
+  
+  &:hover, &:focus {
+    color: $primary-dark;
+    text-decoration: none;
+  }
+}
+
+// Lists
+ul, ol {
+  padding-left: $spacer-lg;
+}
+
+// Images
+img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+}
+
+// Buttons
+button {
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  padding: 0;
+  
+  &:focus {
+    outline: none;
+  }
+}
+
+// Form elements
+input, button, select, optgroup, textarea {
+  margin: 0;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+// Tables
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+// Remove animations for people who've turned them off
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+// Focus styles
+:focus {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid $primary;
+  outline-offset: 2px;
+}

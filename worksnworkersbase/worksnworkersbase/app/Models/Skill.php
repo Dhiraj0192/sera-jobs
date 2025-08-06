@@ -1,0 +1,59 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Facades\Auth;
+
+class Skill extends Model
+{
+    protected $fillable = [
+        'candidate_id',
+        'skill',
+        'level',
+        'description',
+    ];
+
+    public function candidate(){
+        return $this->belongsTo('App\Models\User');
+    }
+
+    public function abortIfNotOwner($user = null, $errorCode = 403){
+        if($user == null)
+            $user = Auth::user();
+
+        if($this->candidate_id != $user->id)
+            abort($errorCode);
+        
+        return true;
+    }
+
+    public static function boot()
+    {
+        parent::boot();
+
+        self::creating(function ($model) {
+            $model->candidate_id = empty($model->candidate_id) ? auth()->user()->id : $model->candidate_id;
+        });
+
+        self::created(function ($model) {
+            // ... code here
+        });
+
+        self::updating(function ($model) {
+            // ... code here
+        });
+
+        self::updated(function ($model) {
+            // ... code here
+        });
+
+        self::deleting(function ($model) {
+            // ... code here
+        });
+
+        self::deleted(function ($model) {
+            // ... code here
+        });
+    }
+}

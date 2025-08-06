@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind CSS Test</title>
+    <link rel="stylesheet" href="css/tailwind.css">
+</head>
+
+<body>
+    <div class="min-h-screen bg-gray-100 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl font-bold text-gray-900 mb-8">
+                    Tailwind CSS is <span class="text-gradient">Working!</span>
+                </h1>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+                    <div class="card">
+                        <div class="card-body">
+                            <h3 class="text-xl font-semibold mb-2">Custom Components</h3>
+                            <p class="text-gray-600">Using custom card component</p>
+                            <button class="btn btn-primary mt-4">Primary Button</button>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-lg p-6">
+                        <h3 class="text-xl font-semibold mb-2">Tailwind Classes</h3>
+                        <p class="text-gray-600">Using raw Tailwind utilities</p>
+                        <button class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded mt-4">
+                            Tailwind Button
+                        </button>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-body">
+                            <h3 class="text-xl font-semibold mb-2">Responsive Design</h3>
+                            <p class="text-gray-600">Mobile-first responsive</p>
+                            <button class="btn btn-success mt-4">Success Button</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

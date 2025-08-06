@@ -1,0 +1,14 @@
+{
+    "/js/app.js": "/js/app.js",
+    "/frontend/js/main.js": "/frontend/js/main.js",
+    "/frontend/css/style.css": "/frontend/css/style.css",
+    "/css/app.css": "/css/app.css",
+    "/css/tailwind.css": "/css/tailwind.css",
+    "/frontend/fonts/fontawesome-webfont.eot": "/frontend/fonts/fontawesome-webfont.eot",
+    "/frontend/fonts/fontawesome-webfont.svg": "/frontend/fonts/fontawesome-webfont.svg",
+    "/frontend/fonts/fontawesome-webfont.ttf": "/frontend/fonts/fontawesome-webfont.ttf",
+    "/frontend/fonts/fontawesome-webfont.woff": "/frontend/fonts/fontawesome-webfont.woff",
+    "/frontend/fonts/fontawesome-webfont.woff2": "/frontend/fonts/fontawesome-webfont.woff2",
+    "/frontend/fonts/FontAwesome.otf": "/frontend/fonts/FontAwesome.otf",
+    "/frontend/css/font-awesome.min.css": "/frontend/css/font-awesome.min.css"
+}

@@ -1,0 +1,16 @@
+.modal .modal-dialog.position-top {
+    vertical-align: top;
+}
+button {
+    cursor: pointer;
+}
+.sidebar-label {
+    opacity: 1;
+    color: #fff35d;
+}
+.custom-file .custom-file-control {
+    overflow: hidden;
+}
+.admin-site-logo {
+    max-height: 50px;
+}

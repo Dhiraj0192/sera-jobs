@@ -1,0 +1,579 @@
+@import url(https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500;600;700&display=swap);
+/*
+ * Works and Workers - Modern Frontend Redesign
+ * Main Stylesheet
+ */
+/*
+ * Works and Workers - Modern Frontend Redesign
+ * Variables
+ */
+/*
+ * Works and Workers - Modern Frontend Redesign
+ * Mixins
+ */
+/*
+ * Works and Workers - Modern Frontend Redesign
+ * Reset & Base Styles
+ */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Open Sans", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #333333;
+  background-color: #ffffff;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6,
+p, ul, ol, dl, figure,
+blockquote, fieldset, legend {
+  margin: 0 0 1rem 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #333333;
+}
+
+h1 {
+  font-size: 2.25rem;
+  margin-bottom: 2rem;
+}
+
+h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+h4 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+h5 {
+  font-size: 1.125rem;
+  margin-bottom: 0.5rem;
+}
+
+h6 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+a {
+  color: #2a41e8;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+a:hover, a:focus {
+  color: rgb(21.7330508475, 43.4661016949, 201.2669491525);
+  text-decoration: none;
+}
+
+ul, ol {
+  padding-left: 1.5rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+}
+
+button {
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+button:focus {
+  outline: none;
+}
+
+input, button, select, optgroup, textarea {
+  margin: 0;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+:focus {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid #2a41e8;
+  outline-offset: 2px;
+}
+
+/*
+ * Works and Workers - Modern Frontend Redesign
+ * Typography
+ */
+body {
+  font-family: "Open Sans", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #333333;
+}
+
+@media (max-width: 767px) {
+  html {
+    font-size: 15px;
+  }
+  h1 {
+    font-size: 1.9125rem;
+  }
+  h2 {
+    font-size: 1.4875rem;
+  }
+  h3 {
+    font-size: 1.35rem;
+  }
+}
+@media (max-width: 575px) {
+  html {
+    font-size: 14px;
+  }
+  h1 {
+    font-size: 1.575rem;
+  }
+  h2 {
+    font-size: 1.3125rem;
+  }
+  h3 {
+    font-size: 1.2rem;
+  }
+}
+.text-primary {
+  color: #2a41e8 !important;
+}
+
+.text-secondary {
+  color: #777777 !important;
+}
+
+.text-accent {
+  color: #ff9800 !important;
+}
+
+.text-success {
+  color: #28a745 !important;
+}
+
+.text-info {
+  color: #17a2b8 !important;
+}
+
+.text-warning {
+  color: #ffc107 !important;
+}
+
+.text-danger {
+  color: #dc3545 !important;
+}
+
+.text-light {
+  color: #ffffff !important;
+}
+
+.text-dark {
+  color: #333333 !important;
+}
+
+.text-muted {
+  color: #999999 !important;
+}
+
+.font-light {
+  font-weight: 300 !important;
+}
+
+.font-normal {
+  font-weight: 400 !important;
+}
+
+.font-medium {
+  font-weight: 500 !important;
+}
+
+.font-semibold {
+  font-weight: 600 !important;
+}
+
+.font-bold {
+  font-weight: 700 !important;
+}
+
+.text-left {
+  text-align: left !important;
+}
+
+.text-center {
+  text-align: center !important;
+}
+
+.text-right {
+  text-align: right !important;
+}
+
+.text-lowercase {
+  text-transform: lowercase !important;
+}
+
+.text-uppercase {
+  text-transform: uppercase !important;
+}
+
+.text-capitalize {
+  text-transform: capitalize !important;
+}
+
+.text-underline {
+  text-decoration: underline !important;
+}
+
+.text-no-underline {
+  text-decoration: none !important;
+}
+
+.text-wrap {
+  white-space: normal !important;
+}
+
+.text-nowrap {
+  white-space: nowrap !important;
+}
+
+.text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.text-xs {
+  font-size: 0.75rem !important;
+}
+
+.text-sm {
+  font-size: 0.875rem !important;
+}
+
+.text-base {
+  font-size: 1rem !important;
+}
+
+.text-lg {
+  font-size: 1.125rem !important;
+}
+
+.text-xl {
+  font-size: 1.25rem !important;
+}
+
+.text-xxl {
+  font-size: 1.5rem !important;
+}
+
+.leading-none {
+  line-height: 1 !important;
+}
+
+.leading-tight {
+  line-height: 1.25 !important;
+}
+
+.leading-normal {
+  line-height: 1.5 !important;
+}
+
+.leading-loose {
+  line-height: 1.8 !important;
+}
+
+/*
+ * Utility Classes
+ */
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.d-block {
+  display: block;
+}
+
+.d-inline {
+  display: inline;
+}
+
+.d-inline-block {
+  display: inline-block;
+}
+
+.d-flex {
+  display: flex;
+}
+
+.d-none {
+  display: none;
+}
+
+.m-0 {
+  margin: 0;
+}
+
+.m-1 {
+  margin: 0.25rem;
+}
+
+.m-2 {
+  margin: 0.5rem;
+}
+
+.m-3 {
+  margin: 1rem;
+}
+
+.m-4 {
+  margin: 1.5rem;
+}
+
+.m-5 {
+  margin: 3rem;
+}
+
+.p-0 {
+  padding: 0;
+}
+
+.p-1 {
+  padding: 0.25rem;
+}
+
+.p-2 {
+  padding: 0.5rem;
+}
+
+.p-3 {
+  padding: 1rem;
+}
+
+.p-4 {
+  padding: 1.5rem;
+}
+
+.p-5 {
+  padding: 3rem;
+}
+
+.justify-content-center {
+  justify-content: center;
+}
+
+.justify-content-between {
+  justify-content: space-between;
+}
+
+.align-items-center {
+  align-items: center;
+}
+
+.border {
+  border: 1px solid #dee2e6;
+}
+
+.border-0 {
+  border: 0;
+}
+
+.rounded {
+  border-radius: 0.25rem;
+}
+
+.rounded-lg {
+  border-radius: 0.5rem;
+}
+
+/*
+ * Header Styles - Redesigned Layout
+ */
+header .menu-sec {
+  padding: 0;
+}
+header .menu-sec .container-fluid {
+  padding: 0;
+}
+header .menu-sec .container-fluid .container .row {
+  margin: 0;
+}
+header .menu-sec .container-fluid .container .row .col-lg-8 {
+  background: #ffffff;
+  padding: 15px 20px;
+}
+header .menu-sec .container-fluid .container .row .col-lg-8 .logo {
+  margin-right: 30px;
+}
+header .menu-sec .container-fluid .container .row .col-lg-8 .logo img {
+  max-height: 50px;
+  width: auto;
+}
+header .menu-sec .container-fluid .container .row .col-lg-8 .main-navigation ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+header .menu-sec .container-fluid .container .row .col-lg-8 .main-navigation ul li {
+  margin-right: 30px;
+}
+header .menu-sec .container-fluid .container .row .col-lg-8 .main-navigation ul li:last-child {
+  margin-right: 0;
+}
+header .menu-sec .container-fluid .container .row .col-lg-8 .main-navigation ul li a {
+  color: #333333;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 10px 0;
+  transition: color 0.3s ease;
+}
+header .menu-sec .container-fluid .container .row .col-lg-8 .main-navigation ul li a:hover {
+  color: #2a41e8;
+}
+header .menu-sec .container-fluid .container .row .col-lg-4 {
+  padding: 15px 20px;
+}
+header .menu-sec .container-fluid .container .row .col-lg-4.header-background {
+  background: linear-gradient(135deg, #2a41e8 0%, #1e88e5 100%);
+}
+header .menu-sec .container-fluid .container .row .col-lg-4 .btn-extars {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+header .menu-sec .container-fluid .container .row .col-lg-4 .btn-extars .post-job-btn {
+  background: #28a745;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-right: 15px;
+  transition: background 0.3s ease;
+}
+header .menu-sec .container-fluid .container .row .col-lg-4 .btn-extars .post-job-btn:hover {
+  background: rgb(30.1449275362, 125.8550724638, 52);
+  color: white;
+}
+header .menu-sec .container-fluid .container .row .col-lg-4 .btn-extars .post-job-btn i {
+  margin-right: 5px;
+}
+header .menu-sec .container-fluid .container .row .col-lg-4 .btn-extars .account-btns {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+header .menu-sec .container-fluid .container .row .col-lg-4 .btn-extars .account-btns li {
+  margin-left: 10px;
+}
+header .menu-sec .container-fluid .container .row .col-lg-4 .btn-extars .account-btns li a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+header .menu-sec .container-fluid .container .row .col-lg-4 .btn-extars .account-btns li a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+header .menu-sec .container-fluid .container .row .col-lg-4 .btn-extars .account-btns li a i {
+  margin-right: 5px;
+}
+
+@media (max-width: 991px) {
+  header .menu-sec .container .row {
+    flex-direction: column;
+  }
+  header .menu-sec .container .row .col-lg-8,
+  header .menu-sec .container .row .col-lg-4 {
+    width: 100%;
+    max-width: 100%;
+    flex: none;
+  }
+  header .menu-sec .container .row .col-lg-8 .main-navigation {
+    display: none;
+  }
+  header .menu-sec .container .row .col-lg-4 .btn-extars {
+    justify-content: center;
+  }
+  header .menu-sec .container .row .col-lg-4 .btn-extars .account-btns {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+.stick-top.forsticky.white {
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.responsive-header {
+  display: none;
+}
+@media (max-width: 991px) {
+  .responsive-header {
+    display: block;
+  }
+}
+
+@media (min-width: 992px) {
+  .responsive-header {
+    display: none !important;
+  }
+}
