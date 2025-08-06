@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# SSH Keys and Certificates
+*.pem
+*.key
+*.crt
+*.p12
+id_rsa*
+id_ed25519*
+.ssh/
+
+# Database
+*.sqlite
+*.db
+
+# Logs
+*.log
+logs/
+storage/logs/
+
+# Cache
+.cache/
+storage/framework/cache/
+storage/framework/sessions/
+storage/framework/views/
+
+# Uploads
+public/uploads/
+storage/app/public/uploads/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build files
+public/css/
+public/js/
+public/mix-manifest.json
+
+# Temporary files
+*.tmp
+*.temp
